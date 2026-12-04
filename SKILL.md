@@ -4,7 +4,7 @@ description: >
   短剧台词「去 AI 味」外科手术刀。将充满翻译腔、说明书味、谜语人留白、匀速念经和满屏平淡句号的 AI 短剧台词，精修为符合演员气口、情绪张力拉满、可直接进组拍摄的真人对白。适用于竖屏短剧、微短剧、漫剧单场台词精修与去 AI 味改造，不用于整剧大纲生成或跨集剧情编排。
 license: MIT
 metadata:
-  author: dydygu (dydy迪迪咕)
+  author: didigu-ai (dydy迪迪咕)
   version: "1.0.0"
 ---
 

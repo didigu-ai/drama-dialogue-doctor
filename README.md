@@ -3,7 +3,7 @@
 > **专治 AI 短剧台词的八大顽疾**：说明书腔、播音腔、满屏平淡句号、反向灌输背景、谜语人绕弯、行话无痛感、匀速念经感、网文套话括号。  
 > 丢进一段 AI 写的尬台词，30 秒吐出**符合演员气口、标点张力拉满、可直接进组拍摄**的真人对白。
 
-由 **dydy迪迪咕（[@dydygu](https://github.com/dydygu)）** 开源维护——影视公司 AI 架构师，专注 AI 短剧工业化工作流与实用 Agent Skills。
+由 **dydy迪迪咕（[@didigu-ai](https://github.com/didigu-ai)）** 开源维护——影视公司 AI 架构师，专注 AI 短剧工业化工作流与实用 Agent Skills。
 
 ---
 
@@ -61,10 +61,10 @@
 
 ```bash
 # Claude Code / 通用 Agent Skills 目录
-git clone https://github.com/dydygu/drama-dialogue-doctor.git ~/.agents/skills/drama-dialogue-doctor
+git clone https://github.com/didigu-ai/drama-dialogue-doctor.git ~/.agents/skills/drama-dialogue-doctor
 
 # 如果你使用 Codex，也可直接软链或克隆到 ~/.codex/skills/
-git clone https://github.com/dydygu/drama-dialogue-doctor.git ~/.codex/skills/drama-dialogue-doctor
+git clone https://github.com/didigu-ai/drama-dialogue-doctor.git ~/.codex/skills/drama-dialogue-doctor
 ```
 
 安装完成后，在对话中直接输入：
@@ -97,7 +97,7 @@ drama-dialogue-doctor/
 
 ## 关于作者与后续开源计划
 
-- **作者**：**dydy迪迪咕**（GitHub: [@dydygu](https://github.com/dydygu)｜抖音 / 视频号 / 小红书 / B站同名：`dydy迪迪咕`）
+- **作者**：**dydy迪迪咕**（GitHub: [@didigu-ai](https://github.com/didigu-ai)｜抖音 / 视频号 / 小红书 / B站同名：`dydy迪迪咕`）
 - **后续开源预告**：
   - `drama-hook-audit`：短剧前 3 集黄金钩子 & 断章体检师
   - `drama-compliance-guard`：短剧过审排雷 & 合规平替扫描仪
@@ -107,4 +107,4 @@ drama-dialogue-doctor/
 
 ## License
 
-[MIT](LICENSE) © 2026 dydygu (dydy迪迪咕)
+[MIT](LICENSE) © 2026 didigu-ai (dydy迪迪咕)
