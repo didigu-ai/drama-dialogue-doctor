@@ -1,24 +1,29 @@
-# drama-dialogue-doctor｜短剧台词「去 AI 味」手术刀
+<p align="center">
+  <img src="assets/banner.svg" alt="drama-dialogue-doctor banner" width="100%" />
+</p>
 
-> **专治 AI 短剧台词的八大顽疾**：说明书腔、播音腔、满屏平淡句号、反向灌输背景、谜语人绕弯、行话无痛感、匀速念经感、网文套话括号。  
-> 丢进一段 AI 写的尬台词，30 秒吐出**符合演员气口、标点张力拉满、可直接进组拍摄**的真人对白。
+<p align="center">
+  <img src="https://img.shields.io/badge/License-MIT-EBBE5A?style=for-the-badge" alt="MIT License" />
+  <img src="https://img.shields.io/badge/Agent_Skill-Codex_%7C_Claude_Code_%7C_Antigravity-1F2937?style=for-the-badge" alt="Agent Skill" />
+  <img src="https://img.shields.io/badge/Zero_Dependency-纯提示词即装即用-2E7D32?style=for-the-badge" alt="Zero Dependency" />
+  <img src="https://img.shields.io/badge/Author-dydy迪迪咕_(@didigu--ai)-0D1117?style=for-the-badge" alt="Author" />
+</p>
 
-由 **dydy迪迪咕（[@didigu-ai](https://github.com/didigu-ai)）** 开源维护——影视公司 AI 架构师，专注 AI 短剧工业化工作流与实用 Agent Skills。
-
----
-
-## 为什么做这个 Skill？
-
-现在 GitHub 上很多“AI 写短剧”提示词动辄几十步、塞满玄学概念，跑出来的台词却依然一股浓浓的 AI 味：
-- 全篇都是平淡的句号，演员拿到手根本不知道哪里该压、哪里该炸；
-- 角色动不动对着仇人背诵三年前的背景设定；
-- 满屏 `（眼神微冷）`、`（淡淡开口）`、`（嘴角勾起一抹冷笑）`，导演根本没法拍。
-
-**`drama-dialogue-doctor` 不搞大而全的噱头，只把「单场台词精修」这一把手术刀磨到极致。**
+<p align="center">
+  <b>专治 AI 短剧台词八大顽疾</b>：满屏平淡句号 · 播音腔 · 网文套话括号 · 反向灌输背景 · 谜语人留白 · 行业黑话无痛感 · 匀速念经感<br/>
+  丢进一段 AI 尬台词，30 秒改成<b>符合演员气口、情绪张力拉满、可直接进组拍摄</b>的真人对白。
+</p>
 
 ---
 
-## 实测前后对比（一眼看懂差距）
+## 🎯 实测前后对比（一眼看懂差距）
+
+<p align="center">
+  <img src="assets/dialogue-diff-demo.png" alt="AI 尬台词 vs Skill 精修后对照" width="88%" />
+</p>
+
+<details>
+<summary><b>📄 点击展开完整纯文本对照（商战摊牌原稿 vs 手术精修稿）</b></summary>
 
 ### ❌ 原 AI 尬台词（说明书腔 + 满屏句号 + 网文括号）
 ```text
@@ -36,52 +41,70 @@
 林辰（抬眼钉住对方｜一字一顿）：给你三分钟，打电话问问你爸——现在陈氏集团，归谁管！
 ```
 
-更多赛道案例（商战摊牌 / 都市情感 / 医疗急诊）见 [`examples/`](examples/) 目录。
+</details>
+
+> 更多赛道完整前后实测案例（**商战摊牌 / 都市情感 / 医疗急诊**）见 [`examples/`](examples/) 目录。
 
 ---
 
-## 核心手术能力（八维诊断法则）
+## ⚡ 为什么做这个 Skill？
 
-1. **演员气口标点张力**：严禁满屏平淡句号，用 `！` `？！` `——` `……` 与干脆短句号 `。` 拉出“破防 vs 冷静上位”的情绪反差（详见 [`references/punctuation-rhythm.md`](references/punctuation-rhythm.md)）。
-2. **角色语言指纹**：遮住人名也能分出上位主角、市井反派、围观捧哏与专业助理。
-3. **反向灌输死刑**：砍掉“三年前你害死我爸”式说明书，改用物证动作 + 带刺逼问。
-4. **攻防回合推进**：强制形成「施压 → 反刺探 → 恼羞加码 → 收刀算账」的真实交锋。
-5. **快慢变速气口**：`3～6 字`短促快刀句劈开局面 + `8～18 字`算账句亮筹码，打破匀速念经。
-6. **物证 + 大白话同轮直给**：拒绝文艺谜语人，让竖屏观众 1 秒听懂利害后果。
-7. **行业黑话当句翻译**：医疗、金融、律政术语紧跟“多少钱 / 判几年 / 谁死谁活”。
-8. **表演括号去套话**：把 `（眼神微冷）` 等网文词强制换成 `（具体小动作｜发声方式）`（详见 [`references/stage-direction-map.md`](references/stage-direction-map.md)）。
+现在 GitHub 上很多“AI 写短剧”提示词动辄几十步、塞满玄学概念，跑出来的台词却依然一股浓浓的 AI 味：
+- **满屏平淡句号**：演员拿到本子根本不知道哪句该压、哪句该炸；
+- **替观众背说明书**：角色动不动对着早就知情的仇人背诵三年前的背景设定；
+- **网文套话不可实拍**：满屏 `（眼神微冷）`、`（淡淡开口）`、`（嘴角勾起一抹冷笑）`，导演根本没法指挥演员。
+
+**`drama-dialogue-doctor` 不搞大而全的噱头，只把「单场台词精修」这一把外科手术刀磨到极致。**
 
 ---
 
-## 5 分钟快速安装
+## 🔪 核心手术能力（八维诊断法则）
 
-### 方式一：Codex / Claude Code / Antigravity 等支持 Agent Skills 的工具（推荐）
+| 维度 | 专治什么 AI 病灶 | 手术刀改法 |
+|---|---|---|
+| **1. 演员气口标点张力** | 全篇平淡句号、念经无起伏 | 爆发用 `！/？！`，试探用 `……`，冷静上位用 `——` + 干脆短句号 `。` 拉反差（详见 [`punctuation-rhythm.md`](references/punctuation-rhythm.md)） |
+| **2. 表演括号去套话** | `眼神微冷`、`淡淡开口` 不可实拍 | 强制改为 **`（具体手部/身体小动作｜发声方式）`**（详见 [`stage-direction-map.md`](references/stage-direction-map.md)） |
+| **3. 角色语言指纹** | 全员播音腔、遮住人名分不清谁说话 | 区分恶霸短促施压、上位者字字带代价、围观者替观众喊痛点 |
+| **4. 反向灌输死刑** | 角色对着对手背三年前背景说明书 | 压缩为 **1 个具体物证动作 + 1 句带刺当下逼问** |
+| **5. 攻防回合推进** | 两人站桩各说各的独白 | 强制形成「施压 → 反刺探 → 恼羞加码 → 收刀算账」 |
+| **6. 快慢变速气口** | 全篇 15 字等长主谓宾匀速念经 | `3～6 字`短促快刀句劈开局面 + `8～18 字`算账句亮筹码 |
+| **7. 物证 + 大白话直给** | 文艺谜语人，竖屏观众 3 秒听不懂 | 事实与利害结论必须在同一轮（1～2 句内）用大白话挑明 |
+| **8. 行业黑话当句翻译** | 金融/医疗/律政术语无痛感 | 专业词紧跟大白话后果（多少钱 / 判几年 / 谁死谁活） |
 
-直接克隆到本地 Skills 目录即可自动识别：
+---
+
+## 🚀 30 秒快速安装
+
+### 方式一：Codex / Claude Code / Antigravity 等 Agent 工具（推荐）
+
+一行命令克隆到本地 Skills 目录即可自动识别：
 
 ```bash
-# Claude Code / 通用 Agent Skills 目录
+# Claude Code / Antigravity / 通用 Agent Skills 目录
 git clone https://github.com/didigu-ai/drama-dialogue-doctor.git ~/.agents/skills/drama-dialogue-doctor
 
-# 如果你使用 Codex，也可直接软链或克隆到 ~/.codex/skills/
+# Codex 用户
 git clone https://github.com/didigu-ai/drama-dialogue-doctor.git ~/.codex/skills/drama-dialogue-doctor
 ```
 
 安装完成后，在对话中直接输入：
 > 「用 `drama-dialogue-doctor` 帮我精修下面这场短剧台词：……」
 
-### 方式二：网页版 ChatGPT / Claude / DeepSeek / 豆包（零命令行）
+### 方式二：网页版豆包 / DeepSeek / ChatGPT / Claude（零命令行）
 
 1. 点开本仓库里的 [`SKILL.md`](SKILL.md)，点击右上角 **Copy raw file** 复制全文；
-2. 粘贴到对话里，换行附上你的短剧台词；
-3. 直接发送，即可拿到「病灶诊断 + 精修可拍台词 + 改动对照表」。
+2. 粘贴到对话框，换行附上你的短剧台词；
+3. 直接发送，30 秒拿到「病灶诊断 + 精修可拍台词 + 改动对照表」。
 
 ---
 
-## 仓库结构
+## 📁 仓库结构
 
 ```text
 drama-dialogue-doctor/
+├── assets/
+│   ├── banner.svg                   # 仓库黑金矢量横幅
+│   └── dialogue-diff-demo.png       # 实测红金台词手术对比图
 ├── SKILL.md                         # 核心 Skill 指令与八维手术法则
 ├── references/
 │   ├── punctuation-rhythm.md        # 演员气口标点张力分级手册
@@ -95,9 +118,10 @@ drama-dialogue-doctor/
 
 ---
 
-## 关于作者与后续开源计划
+## 👤 关于作者与后续开源计划
 
-- **作者**：**dydy迪迪咕**（GitHub: [@didigu-ai](https://github.com/didigu-ai)｜抖音 / 视频号 / 小红书 / B站同名：`dydy迪迪咕`）
+- **作者**：**dydy迪迪咕** — 影视公司 AI 架构师｜专注 AI 短剧工业化工作流与实用 Agent Skills  
+  GitHub: [@didigu-ai](https://github.com/didigu-ai) ｜ 抖音 / 视频号 / 小红书 / B站同名：**`dydy迪迪咕`**
 - **后续开源预告**：
   - `drama-hook-audit`：短剧前 3 集黄金钩子 & 断章体检师
   - `drama-compliance-guard`：短剧过审排雷 & 合规平替扫描仪
