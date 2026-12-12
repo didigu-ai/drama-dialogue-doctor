@@ -28,7 +28,7 @@
   <!-- Top pill badge -->
   <rect x="405" y="34" width="390" height="36" rx="18" fill="#EBBE5A" fill-opacity="0.14" stroke="#EBBE5A" stroke-opacity="0.75" stroke-width="1.2"/>
   <text x="600" y="57" text-anchor="middle" fill="#FFE6A3" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">
-    dydy迪迪咕 · AI Architect Open-Source Skill
+    didi迪迪咕 · AI Architect Open-Source Skill
   </text>
   <!-- Main Repo Title -->
   <text x="600" y="146" text-anchor="middle" fill="url(#goldText)" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="56" font-weight="900" letter-spacing="1">

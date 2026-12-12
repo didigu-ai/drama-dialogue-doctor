@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/License-MIT-EBBE5A?style=for-the-badge" alt="MIT License" />
   <img src="https://img.shields.io/badge/Agent_Skill-Codex_%7C_Claude_Code_%7C_Antigravity-1F2937?style=for-the-badge" alt="Agent Skill" />
   <img src="https://img.shields.io/badge/Zero_Dependency-纯提示词即装即用-2E7D32?style=for-the-badge" alt="Zero Dependency" />
-  <img src="https://img.shields.io/badge/Author-dydy迪迪咕_(@didigu--ai)-0D1117?style=for-the-badge" alt="Author" />
+  <img src="https://img.shields.io/badge/Author-didi迪迪咕_(@didigu--ai)-0D1117?style=for-the-badge" alt="Author" />
 </p>
 
 <p align="center">
@@ -120,8 +120,8 @@ drama-dialogue-doctor/
 
 ## 👤 关于作者与后续开源计划
 
-- **作者**：**dydy迪迪咕** — 影视公司 AI 架构师｜专注 AI 短剧工业化工作流与实用 Agent Skills  
-  GitHub: [@didigu-ai](https://github.com/didigu-ai) ｜ 抖音 / 视频号 / 小红书 / B站同名：**`dydy迪迪咕`**
+- **作者**：**didi迪迪咕** — 影视公司 AI 架构师｜专注 AI 短剧工业化工作流与实用 Agent Skills  
+  GitHub: [@didigu-ai](https://github.com/didigu-ai) ｜ 抖音 / 视频号 / 小红书 / B站同名：**`didi迪迪咕`**
 - **后续开源预告**：
   - `drama-hook-audit`：短剧前 3 集黄金钩子 & 断章体检师
   - `drama-compliance-guard`：短剧过审排雷 & 合规平替扫描仪
@@ -131,4 +131,4 @@ drama-dialogue-doctor/
 
 ## License
 
-[MIT](LICENSE) © 2026 didigu-ai (dydy迪迪咕)
+[MIT](LICENSE) © 2026 didigu-ai (didi迪迪咕)
